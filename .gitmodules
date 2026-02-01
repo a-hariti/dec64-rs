@@ -1,0 +1,3 @@
+[submodule "DEC64"]
+	path = DEC64
+	url = git@github.com:douglascrockford/DEC64.git
