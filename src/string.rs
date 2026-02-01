@@ -1,3 +1,22 @@
+//! String formatting utilities for `Dec64`.
+//!
+//! This module provides the `Mode` enum and `Dec64Formatter` for formatting
+//! DEC64 values in standard, scientific, or engineering notation.
+//!
+//! ```rust
+//! use dec64_rs::{Dec64, Dec64Formatter, Mode};
+//!
+//! let n = Dec64::new(12345, -2); // 123.45
+//!
+//! let standard = Dec64Formatter::new().mode(Mode::Standard).format(n);
+//! let scientific = Dec64Formatter::new().mode(Mode::Scientific).format(n);
+//! let engineering = Dec64Formatter::new().mode(Mode::Engineering).format(n);
+//!
+//! assert_eq!(standard, "123.45");
+//! assert_eq!(scientific, "1.2345e2");
+//! assert_eq!(engineering, "123.45");
+//! ```
+
 use crate::Dec64;
 use std::fmt::Write;
 
@@ -13,6 +32,9 @@ pub enum Mode {
 }
 
 /// A configurable formatter for `Dec64` values.
+///
+/// The formatter is builder-style and defaults to standard formatting with
+/// no grouping separators and `.` as the decimal point.
 pub struct Dec64Formatter {
     decimal_point: char,
     mode: Mode,

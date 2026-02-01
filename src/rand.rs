@@ -1,3 +1,18 @@
+//! Random number utilities for `Dec64`.
+//!
+//! The generator is deterministic and intended for simulations/tests, not
+//! cryptographic use.
+//!
+//! ```rust
+//! use dec64_rs::{Dec64, Dec64Rng};
+//!
+//! let mut rng = Dec64Rng::default();
+//! for _ in 0..3 {
+//!     let n: Dec64 = rng.next();
+//!     assert!(n >= Dec64::ZERO && n <= Dec64::ONE);
+//! }
+//! ```
+
 use crate::Dec64;
 
 /// A random number generator for `Dec64`.
