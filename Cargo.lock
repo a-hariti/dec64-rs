@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "dec64"
+name = "dec64-rs"
 version = "0.1.0"

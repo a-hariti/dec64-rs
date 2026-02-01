@@ -1,6 +1,15 @@
 [package]
-name = "dec64"
+name = "dec64-rs"
 version = "0.1.0"
 edition = "2024"
+description = "DEC64 decimal floating point with 16 digits of precision"
+license = "MIT"
+readme = "README.md"
+authors = ["Abdellah Hariti <haritiabdellah@gmail.com>"]
+repository = "https://github.com/a-hariti/dec64-rs"
+homepage = "https://github.com/a-hariti/dec64-rs"
+documentation = "https://docs.rs/dec64-rs"
+keywords = ["decimal", "dec64", "floating-point", "base10"]
+categories = ["mathematics", "science"]
 
 [dependencies]

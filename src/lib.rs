@@ -4,7 +4,7 @@
 //! The main entry point is [`Dec64`].
 //!
 //! ```rust
-//! use dec64::Dec64;
+//! use dec64_rs::Dec64;
 //!
 //! let a: Dec64 = "0.1".parse().unwrap();
 //! let b: Dec64 = "0.2".parse().unwrap();
@@ -21,7 +21,7 @@
 /// **16 decimal digits** of precision.
 ///
 /// ```
-/// use dec64::Dec64;
+/// use dec64_rs::Dec64;
 ///
 /// let a: Dec64 = "0.1".parse().unwrap();
 /// let b: Dec64 = "0.2".parse().unwrap();
@@ -45,7 +45,7 @@
 ///
 /// # Math Functions
 /// ```
-/// use dec64::Dec64;
+/// use dec64_rs::Dec64;
 ///
 /// let x = Dec64::PI;
 /// let s = x.sin(); // ~0
@@ -56,7 +56,7 @@
 ///
 /// The `Dec64Formatter` allows for customized output:
 /// ```
-/// use dec64::{Dec64, Dec64Formatter, Mode};
+/// use dec64_rs::{Dec64, Dec64Formatter, Mode};
 ///
 /// let n = Dec64::new(1234567, -2); // 12345.67
 /// let f = Dec64Formatter::new()
