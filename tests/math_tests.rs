@@ -1,4 +1,4 @@
-use dec64::Dec64;
+use dec64_rs::Dec64;
 mod common;
 use common::*;
 

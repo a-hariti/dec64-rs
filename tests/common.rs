@@ -1,5 +1,5 @@
 #![allow(dead_code)]
-use dec64::Dec64;
+use dec64_rs::Dec64;
 
 pub const NAN: Dec64 = Dec64::NAN;
 pub const NONNAN: Dec64 = Dec64::NAN; // C: 128 (0x80) is NAN.

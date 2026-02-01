@@ -1,4 +1,4 @@
-use dec64::{Dec64, Dec64Error};
+use dec64_rs::{Dec64, Dec64Error};
 
 #[test]
 fn test_checked_arithmetic() {
